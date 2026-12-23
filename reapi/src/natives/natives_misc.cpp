@@ -3749,7 +3749,7 @@ cell AMX_NATIVE_CALL rh_drop_client(AMX *amx, cell *params)
 	CHECK_APICLIENT_CONNECTED(pClient, arg_index);
 
 	char messagebuf[256];
-	g_RehldsFuncs->DropClient(pClient, false, getAmxString(amx, params[arg_msg], messagebuf));
+	g_RehldsFuncs->DropClient(pClient, false, "%s", getAmxString(amx, params[arg_msg], messagebuf));
 	return TRUE;
 }
 
