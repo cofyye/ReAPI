@@ -16,5 +16,6 @@
 **/*.log
 
 publish
+/release/
 **/appversion.h
 **/reapi_version.inc
